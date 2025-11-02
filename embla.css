@@ -1,0 +1,13 @@
+
+.embla__button {
+  width: 3rem;
+  height: 3rem;
+  z-index: 1;
+  border-radius: 50%;
+  color: var(--text-body);
+
+}
+.embla__button__svg {
+  width: 50%;
+  height: 35%;
+}

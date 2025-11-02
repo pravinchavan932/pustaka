@@ -1,0 +1,15 @@
+/* [project]/embla.css [app-client] (css) */
+.embla__button {
+  z-index: 1;
+  width: 3rem;
+  height: 3rem;
+  color: var(--text-body);
+  border-radius: 50%;
+}
+
+.embla__button__svg {
+  width: 50%;
+  height: 35%;
+}
+
+/*# sourceMappingURL=embla_4cec1de3.css.map*/
